@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#1f6f43">
+<title>enviro.go: ekosistem pertanian sirkular</title>
+<link rel="icon" type="image/png" href="icons/launcher-192.png">
+<link rel="apple-touch-icon" href="icons/launcher-192.png">
+<link rel="stylesheet" href="shared/app.css">
+<style>
+.app{display:flex;gap:14px;align-items:center;text-decoration:none;color:inherit}
+.app img{width:64px;height:64px;border-radius:18px;flex:none}
+.app .go{margin-left:auto;color:var(--g)}
+</style>
+</head>
+<body>
+<div id="app">
+ <header id="top"><div class="logo"><span>enviro<b>.go</b></span></div><span class="sp"></span><span class="chip appchip">Jawa Timur</span></header>
+ <main id="view">
+  <h1>Pilih aplikasi</h1>
+  <p class="mut">enviro.go terdiri dari tiga aplikasi sesuai tiga lapisan sistem: Apps (petani), Driver (logistik), dan Hub (pengolahan). Buka, lalu pasang ke layar utama HP.</p>
+  <a class="card app" href="petani/"><img src="icons/petani-192.png" alt=""><div><b>enviro.go Petani</b><div class="sm mut">Setor biomassa, status jemput, poin, SMS/USSD</div></div><span class="go">›</span></a>
+  <a class="card app" href="driver/"><img src="icons/driver-192.png" alt=""><div><b>enviro.go Driver</b><div class="sm mut">Jadwal & rute per klaster, navigasi, jemput dengan GPS</div></div><span class="go">›</span></a>
+  <a class="card app" href="hub/"><img src="icons/hub-192.png" alt=""><div><b>enviro.go Hub</b><div class="sm mut">Timbang, olah SOP, distribusi, KPI, karbon, ledger (Operator & Pemantau)</div></div><span class="go">›</span></a>
+  <div class="card blue sm">
+   <b>Cara pasang di Android</b>
+   <ol class="steps"><li>Buka aplikasi yang diinginkan di <b>Chrome</b>.</li><li>Ketuk menu ⋮ → <b>Instal aplikasi</b> (atau <b>Tambahkan ke layar utama</b>).</li><li>Ulangi untuk aplikasi lain. Di iPhone: Safari → Bagikan → <b>Tambahkan ke Layar Utama</b>.</li></ol>
+   <p class="mut">Jangan membuka berkas .html langsung dari WhatsApp/pengelola berkas: di Android, penampil berkas sering memblokir JavaScript dan penyimpanan sehingga aplikasi tidak bisa dibuka atau tidak bisa masuk.</p>
+  </div>
+  <div class="card sm"><b>Uji coba di satu HP</b><p class="mut">Ketiga aplikasi berbagi data di HP yang sama, jadi alur petani → driver → hub bisa dicoba lengkap. Ketuk "Coba dengan akun demo" di tiap aplikasi (PIN 1234).</p></div>
+ </main>
+</div>
+<script>if('serviceWorker' in navigator&&window.isSecureContext){navigator.serviceWorker.register('sw.js').catch(function(){})}</script>
+</body>
+</html>

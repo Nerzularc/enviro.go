@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#1f6f43">
+<meta name="description" content="enviro.go Driver: Rute penjemputan biomassa per klaster dan konfirmasi jemput.">
+<title>enviro.go Driver</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" href="../icons/driver-192.png">
+<link rel="apple-touch-icon" href="../icons/driver-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<link rel="stylesheet" href="../shared/app.css">
+</head>
+<body>
+<div id="app"><header id="top"></header><div id="helpBanner">Mode Panduan aktif: ketuk tombol apa pun untuk melihat fungsinya. Ketuk ? lagi untuk keluar.</div><main id="view"><p style="padding:20px;text-align:center">Memuat enviro.go…</p></main></div>
+<nav id="nav"><div class="in"></div></nav>
+<div id="sheetWrap"><div class="sheet" id="sheet"></div></div>
+<div id="helpWrap"><div class="sheet" id="helpPop"></div></div>
+<div id="tour"><div class="hole"></div><div class="tip"></div></div>
+<div id="toast"></div>
+<noscript><p style="padding:20px">enviro.go membutuhkan JavaScript. Buka tautan ini di Chrome atau Safari, bukan di penampil berkas.</p></noscript>
+<script>window.ENVIRO_APP='driver';</script>
+<script src="../shared/icons.js"></script>
+<script src="../shared/wilayah.js"></script>
+<script src="../shared/app.js"></script>
+<script>if('serviceWorker' in navigator&&window.isSecureContext){window.addEventListener('load',function(){navigator.serviceWorker.register('../sw.js',{scope:'../'}).catch(function(){})})}</script>
+</body>
+</html>
